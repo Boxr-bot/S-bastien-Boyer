@@ -1,16 +1,18 @@
 // ===== Annonce en pop-up =====
-// Pour une nouvelle annonce : changer le texte et les dates ci-dessous.
-// Le pop-up s'affiche de "debut" jusqu'à la fin du jour "fin", puis disparaît tout seul.
-var ANNONCE = {
-  id: 'fermeture-2026-12-12',
-  debut: '2026-12-01',
-  fin: '2026-12-12',
-  titre: 'Fermeture exceptionnelle',
-  date: 'Samedi 12 décembre',
-  texte: 'La ferme sera exceptionnellement fermée le samedi 12 décembre, pour cause de gastro-entérite. Merci de votre compréhension, et à très vite !'
-};
+// Aucune annonce en cours : ANNONCE = null.
+// Pour en afficher une, remplacer null par un objet comme celui-ci :
+// {
+//   id: 'fermeture-AAAA-MM-JJ',      // identifiant unique de l'annonce
+//   debut: 'AAAA-MM-JJ',             // premier jour d'affichage
+//   fin: 'AAAA-MM-JJ',               // dernier jour d'affichage (disparaît ensuite tout seul)
+//   titre: 'Fermeture exceptionnelle',
+//   date: 'Samedi 12 décembre',
+//   texte: 'La ferme sera exceptionnellement fermée le …'
+// }
+var ANNONCE = null;
 
 (function () {
+  if (!ANNONCE) return;
   var now = new Date();
   var start = new Date(ANNONCE.debut + 'T00:00:00');
   var end = new Date(ANNONCE.fin + 'T23:59:59');
