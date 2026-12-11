@@ -1,3 +1,55 @@
+// ===== Annonce en pop-up =====
+// Pour une nouvelle annonce : changer le texte et les dates ci-dessous.
+// Le pop-up s'affiche de "debut" jusqu'à la fin du jour "fin", puis disparaît tout seul.
+var ANNONCE = {
+  id: 'fermeture-2026-12-12',
+  debut: '2026-12-01',
+  fin: '2026-12-12',
+  titre: 'Fermeture exceptionnelle',
+  date: 'Samedi 12 décembre',
+  texte: 'La ferme sera exceptionnellement fermée le samedi 12 décembre, pour cause de gastro-entérite. Merci de votre compréhension, et à très vite !'
+};
+
+(function () {
+  var now = new Date();
+  var start = new Date(ANNONCE.debut + 'T00:00:00');
+  var end = new Date(ANNONCE.fin + 'T23:59:59');
+  if (now < start || now > end) return;
+  try { if (sessionStorage.getItem('annonce-vue') === ANNONCE.id) return; } catch (e) {}
+
+  var box = document.createElement('div');
+  box.className = 'popup';
+  box.setAttribute('role', 'dialog');
+  box.setAttribute('aria-modal', 'true');
+  box.setAttribute('aria-labelledby', 'popup-titre');
+  box.innerHTML =
+    '<div class="popup-card">' +
+      '<button class="popup-close" aria-label="Fermer">×</button>' +
+      '<div class="popup-icon" aria-hidden="true">⚠️</div>' +
+      '<p class="eyebrow">' + ANNONCE.date + '</p>' +
+      '<h2 id="popup-titre">' + ANNONCE.titre + '</h2>' +
+      '<p>' + ANNONCE.texte + '</p>' +
+      '<div class="actions">' +
+        '<button class="btn btn-primary popup-ok">J\'ai compris</button>' +
+        '<a class="btn btn-outline" href="tel:+33650515836">📞 Appeler</a>' +
+      '</div>' +
+    '</div>';
+
+  function close() {
+    box.remove();
+    document.removeEventListener('keydown', onKey);
+    try { sessionStorage.setItem('annonce-vue', ANNONCE.id); } catch (e) {}
+  }
+  function onKey(e) { if (e.key === 'Escape') close(); }
+
+  box.addEventListener('click', function (e) {
+    if (e.target === box || e.target.closest('.popup-close, .popup-ok')) close();
+  });
+  document.addEventListener('keydown', onKey);
+  document.body.appendChild(box);
+  box.querySelector('.popup-ok').focus();
+})();
+
 // Menu mobile + lien actif + année du pied de page
 (function () {
   var toggle = document.querySelector('.nav-toggle');

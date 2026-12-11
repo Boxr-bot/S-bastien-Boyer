@@ -231,6 +231,34 @@ tbody tr:last-child td { border-bottom: 0; }
   display: flex; flex-wrap: wrap; justify-content: space-between; gap: .8rem; font-size: .85rem; color: #b8ad9f;
 }
 
+/* ---------- Pop-up d'annonce ---------- */
+.popup {
+  position: fixed; inset: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: center; padding: 1rem;
+  background: rgba(20,16,10,.6);
+  animation: popup-fade .25s ease-out;
+}
+.popup-card {
+  position: relative; max-width: 460px; width: 100%;
+  background: var(--paper); border-radius: calc(var(--radius) * 1.4);
+  padding: 2rem 1.8rem 1.6rem; text-align: center;
+  border-top: 6px solid var(--orange);
+  box-shadow: 0 30px 60px -20px rgba(0,0,0,.5);
+  animation: popup-rise .3s ease-out;
+}
+.popup-card h2 { font-size: 1.8rem; }
+.popup-card p { color: var(--text); }
+.popup-card .actions { justify-content: center; margin-top: 1rem; }
+.popup-icon { font-size: 2.6rem; line-height: 1; margin-bottom: .6rem; }
+.popup-close {
+  position: absolute; top: .6rem; right: .8rem;
+  background: none; border: 0; font-size: 1.8rem; line-height: 1;
+  color: var(--muted); cursor: pointer; padding: .2rem .4rem;
+}
+.popup-close:hover { color: var(--soil); }
+@keyframes popup-fade { from { opacity: 0; } }
+@keyframes popup-rise { from { opacity: 0; transform: translateY(16px); } }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .grid-3 { grid-template-columns: 1fr 1fr; }
