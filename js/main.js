@@ -52,10 +52,13 @@ var ANNONCE = null;
   box.querySelector('.popup-ok').focus();
 })();
 
-// Barre du produit de saison : masquée une fois la date data-fin passée
+// Blocs datés : visibles seulement entre data-debut et data-fin (AAAA-MM-JJ, les deux facultatifs)
 (function () {
-  var bar = document.querySelector('.notice[data-fin]');
-  if (bar && new Date() > new Date(bar.dataset.fin + 'T23:59:59')) bar.hidden = true;
+  var now = new Date();
+  document.querySelectorAll('[data-debut], [data-fin]').forEach(function (el) {
+    var d = el.dataset.debut, f = el.dataset.fin;
+    el.hidden = !!((d && now < new Date(d + 'T00:00:00')) || (f && now > new Date(f + 'T23:59:59')));
+  });
 })();
 
 // Menu mobile + lien actif + année du pied de page

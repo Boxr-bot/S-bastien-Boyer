@@ -8,9 +8,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
+    .page-ferme .saisons-ferme { margin: 0 0 1.2rem; }
     .page-ferme .split-img { border-radius: var(--radius); width: 100%; object-fit: cover; }
     .page-ferme .split-img.landscape { aspect-ratio: 4 / 3; }
     .page-ferme .cardon-pics { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
@@ -57,6 +58,15 @@
         <h2>Maraîchers de famille depuis plus de 50 ans</h2>
         <p>Notre exploitation maraîchère est une affaire familiale de plus de 50 ans, située à Saint-Bernard, entre Trévoux et Villefranche-sur-Saône.</p>
         <p>Nous proposons une vente à la ferme, en circuit court, avec des produits locaux et de saison.</p>
+        <h3>Quelques produits et leur saison</h3>
+        <ul class="prices saisons-ferme">
+          <li><span>Petites pommes de terre nouvelles (Délicatesse)</span><strong>1er avril – 15 juillet</strong></li>
+          <li><span>Cerises, 15 variétés</span><strong>23 mai – 1er juillet</strong></li>
+          <li><span>Pommes de terre de consommation</span><strong>fin août – 1er mars</strong></li>
+          <li><span>Oignons, courges, carottes rouges</span><strong>septembre – janvier</strong></li>
+          <li><span>Carottes, poireaux</span><strong>octobre – janvier</strong></li>
+          <li><span>Cardons frais</span><strong>fin octobre – janvier</strong></li>
+        </ul>
         <p class="muted">Maraîcher, producteur local, vente à la ferme, circuit court, fruits et légumes de saison, Val de Saône.</p>
         <div class="actions">
           <a href="produits.html" class="btn btn-primary">Voir les produits et les prix</a>
@@ -108,7 +118,7 @@
           <figcaption>Les citrouilles sous le hangar</figcaption>
         </figure>
         <figure>
-          <img src="images/butternut-potimarron.jpg" alt="Caisse de butternuts surmontée de potimarrons rouges" loading="lazy">
+          <img src="images/butternut-potimarron.jpg?v=2" alt="Caisse de butternuts surmontée de potimarrons rouges" loading="lazy">
           <figcaption>Butternuts et potimarrons</figcaption>
         </figure>
         <figure>
@@ -120,7 +130,7 @@
           <figcaption>Cardons lyonnais au naturel, en bocaux</figcaption>
         </figure>
         <figure>
-          <img src="images/pommes-de-terre.jpg" alt="Sacs de pommes de terre en filets orange sur une palette" loading="lazy">
+          <img src="images/pommes-de-terre.jpg?v=2" alt="Sacs de pommes de terre en filets orange sur une palette" loading="lazy">
           <figcaption>Pommes de terre en sacs</figcaption>
         </figure>
         <figure>
@@ -128,7 +138,7 @@
           <figcaption>Oignons paille et oignons rouges</figcaption>
         </figure>
         <figure>
-          <img src="images/betteraves.jpg" alt="Caisse en bois de betteraves rouges avec une pancarte écrite à la main" loading="lazy">
+          <img src="images/betteraves.jpg?v=2" alt="Caisse en bois de betteraves rouges" loading="lazy">
           <figcaption>Carottes rouges (betteraves)</figcaption>
         </figure>
         <figure>
@@ -206,6 +216,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=8"></script>
+<script src="js/main.js?v=9"></script>
 </body>
 </html>

@@ -8,13 +8,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
     .page-accueil .home-hero {
       position: relative; color: #fff; min-height: calc(88vh - var(--header-h));
       display: flex; align-items: flex-end;
-      background: url("images/courges-etal.jpg") center 60% / cover no-repeat;
+      background: url("images/cardons.jpg") center 60% / cover no-repeat;
     }
     .page-accueil .home-hero::before {
       content: ""; position: absolute; inset: 0;
@@ -86,7 +86,7 @@
   <section class="home-hero">
     <div class="wrap">
       <h1>Des légumes frais, cultivés à deux pas de chez vous.</h1>
-      <p class="lead">Pommes de terre, oignons, courges, cardons, cerises en saison… Récoltés ici, vendus ici, sans intermédiaire.</p>
+      <p class="lead">Pommes de terre, oignons, carottes, poireaux, cardons, cerises en saison… Récoltés ici, vendus ici, sans intermédiaire.</p>
       <div class="actions">
         <a class="btn btn-primary" href="produits.html">Voir les produits &amp; prix</a>
         <a class="btn btn-ghost" href="contact.html">Venir à la ferme</a>
@@ -114,32 +114,32 @@
           <img src="images/cardons.jpg" alt="Cardons frais effilés dans une caisse en bois" loading="lazy">
           <div class="card-body">
             <h3>Cardons</h3>
-            <p>Frais en saison, ou en bocal au naturel toute l'année.</p>
-            <ul class="prices"><li><span>Bocal 850 ml</span><strong>8,50 €</strong></li></ul>
+            <p>Frais de fin octobre à janvier, en bocal toute l'année.</p>
+            <ul class="prices"><li><span>Frais</span><strong>4,00 €/kg</strong></li><li><span>Bocal de 850 ml</span><strong>8,50 €</strong></li></ul>
           </div>
         </a>
         <a class="card now-card" href="produits.html">
-          <img src="images/butternut-potimarron.jpg" alt="Butternuts et potimarrons" loading="lazy">
+          <img src="images/butternut-potimarron.jpg?v=2" alt="Butternuts et potimarrons" loading="lazy">
           <div class="card-body">
             <h3>Courges</h3>
-            <p>Butternut, potimarron, courges bleues, musquées, citrouilles…</p>
-            <ul class="prices"><li><span>Butternut</span><strong>2,00 € / kg</strong></li></ul>
+            <p>Potimarron, butternut, musquée, bleue de Hongrie… De septembre à janvier.</p>
+            <ul class="prices"><li><span>Potimarron, butternut</span><strong>2,50 €/kg</strong></li><li><span>Autres courges</span><strong>1,50 €/kg</strong></li></ul>
           </div>
         </a>
         <a class="card now-card" href="produits.html">
-          <img src="images/pommes-de-terre.jpg" alt="Sacs de pommes de terre" loading="lazy">
+          <img src="images/pommes-de-terre.jpg?v=2" alt="Sacs de pommes de terre" loading="lazy">
           <div class="card-body">
             <h3>Pommes de terre</h3>
-            <p>Variété Sasha, en sacs, pour faire des réserves pour l'hiver.</p>
-            <ul class="prices"><li><span>10 kg / 25 kg</span><strong>8 € / 15 €</strong></li></ul>
+            <p>Variété Sasha, en sacs de 5, 10 ou 25 kg. De fin août au 1er mars.</p>
+            <ul class="prices"><li><span>10 kg</span><strong>10,00 €</strong></li><li><span>25 kg</span><strong>20,00 €</strong></li></ul>
           </div>
         </a>
         <a class="card now-card" href="produits.html">
           <img src="images/oignons.jpg" alt="Filets d'oignons jaunes et rouges" loading="lazy">
           <div class="card-body">
             <h3>Oignons</h3>
-            <p>Oignons paille et oignons rouges, en filets de 2,5 kg.</p>
-            <ul class="prices"><li><span>Paille / rouges</span><strong>4 € / 5 €</strong></li></ul>
+            <p>Oignons paille et oignons rouges. De septembre à janvier.</p>
+            <ul class="prices"><li><span>Paille, 2,5 kg</span><strong>4,00 €</strong></li><li><span>Rouges, 2,5 kg</span><strong>5,00 €</strong></li></ul>
           </div>
         </a>
       </div>
@@ -166,7 +166,7 @@
 
   <section class="section explore">
     <div class="wrap split">
-      <img src="images/courges-variees.jpg" alt="Caisses de courges variées" loading="lazy">
+      <img src="images/oignons.jpg" alt="Filets d'oignons paille et d'oignons rouges" loading="lazy">
       <div>
         <h2>À voir aussi sur le site</h2>
         <ul>
@@ -180,11 +180,19 @@
 
   <section class="section section-alt">
     <div class="wrap">
-      <div class="callout callout-green">
+      <!-- Courges d'Halloween : bloc affiché automatiquement du 1er au 31 octobre 2027 -->
+      <div class="callout" data-debut="2027-10-01" data-fin="2027-10-31" style="margin-bottom:2rem" hidden>
         <div class="icon" aria-hidden="true">🎃</div>
         <div>
-          <h3>Pour les courges, appelez-moi !</h3>
-          <p>Vous cherchez une variété en particulier, ou une belle citrouille pour Halloween ? Un coup de fil au <a href="tel:+33650515836"><strong>06 50 51 58 36</strong></a> et on vous la met de côté.</p>
+          <h3>Courges d'Halloween : offre spéciale en octobre</h3>
+          <p>Uniquement pendant le mois d'octobre, à la ferme. Renseignements au <a href="tel:+33650515836">06 50 51 58 36</a>.</p>
+        </div>
+      </div>
+      <div class="callout">
+        <div class="icon" aria-hidden="true">📞</div>
+        <div>
+          <h3>Une commande, un renseignement ?</h3>
+          <p>Appelez-moi au <a href="tel:+33650515836">06 50 51 58 36</a> pendant les horaires d'ouverture, et on vous met votre commande de côté.</p>
         </div>
       </div>
     </div>
@@ -241,6 +249,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=8"></script>
+<script src="js/main.js?v=9"></script>
 </body>
 </html>
