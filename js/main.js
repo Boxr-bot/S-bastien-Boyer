@@ -33,7 +33,7 @@ var ANNONCE = null;
       '<p>' + ANNONCE.texte + '</p>' +
       '<div class="actions">' +
         '<button class="btn btn-primary popup-ok">J\'ai compris</button>' +
-        '<a class="btn btn-outline" href="tel:+33650515836">📞 Appeler</a>' +
+        '<a class="btn btn-outline" href="tel:+33650515836">📞 Appelez-moi</a>' +
       '</div>' +
     '</div>';
 
