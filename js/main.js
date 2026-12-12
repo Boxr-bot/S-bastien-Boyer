@@ -27,12 +27,13 @@ var ANNONCE = null;
   box.innerHTML =
     '<div class="popup-card">' +
       '<button class="popup-close" aria-label="Fermer">×</button>' +
+      '<div class="popup-icon" aria-hidden="true">⚠️</div>' +
       '<p><strong>' + ANNONCE.date + '</strong></p>' +
       '<h2 id="popup-titre">' + ANNONCE.titre + '</h2>' +
       '<p>' + ANNONCE.texte + '</p>' +
       '<div class="actions">' +
         '<button class="btn btn-primary popup-ok">J\'ai compris</button>' +
-        '<a class="btn btn-outline" href="tel:+33650515836">Appeler</a>' +
+        '<a class="btn btn-outline" href="tel:+33650515836">📞 Appeler</a>' +
       '</div>' +
     '</div>';
 
