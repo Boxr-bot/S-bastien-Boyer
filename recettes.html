@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Recettes de saison : cardons, courges, pommes de terre · Maraîcher local – Sébastien Boyer, Saint-Bernard (01)</title>
-  <meta name="description" content="Recettes de saison simples avec les légumes du maraîcher de Saint-Bernard (Ain) : gratin de cardons, velouté de potimarron, gratin dauphinois, soupe à l'oignon.">
+  <title>Recettes de saison : cardons, courges, pommes de terre - Maraîcher local – Sébastien Boyer, Saint-Bernard (01)</title>
+  <meta name="description" content="Recettes de saison avec les légumes du maraîcher de Saint-Bernard (Ain) : gratin de cardons, velouté de potimarron, gratin dauphinois, soupe à l'oignon.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
     /* Les éléments filtrés (cartes, recettes) doivent bien disparaître malgré leur display */
@@ -18,16 +18,15 @@
     .page-recettes .sommaire { margin-bottom: 3rem; }
     .page-recettes .sommaire .card h3 { font-size: 1.1rem; margin-bottom: .35rem; }
     .page-recettes .card-meta { font-size: .88rem; color: var(--muted); margin: 0 0 .7rem; }
-    .page-recettes .card-meta span + span::before { content: " · "; }
+    .page-recettes .card-meta span + span::before { content: ", "; }
     .page-recettes .card-link { margin-top: auto; font-weight: 600; color: var(--orange-dark); font-size: .92rem; }
 
     /* Fiche recette */
     .page-recettes .recettes-liste { display: flex; flex-direction: column; gap: 2rem; }
     .page-recettes .recette {
-      background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
-      padding: clamp(1.3rem, 4vw, 2.2rem);
+      border-top: 1px solid var(--line); padding-top: 2rem;
     }
-    .page-recettes .recette-head { border-bottom: 1px dashed var(--line); padding-bottom: 1.1rem; margin-bottom: 1.4rem; }
+    .page-recettes .recette-head { margin-bottom: 1.4rem; }
     .page-recettes .recette-head h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
     .page-recettes .recette-head p { color: var(--text); margin-bottom: .8rem; }
     .page-recettes .recette-infos {
@@ -43,13 +42,10 @@
     .page-recettes .etapes { margin: 0; padding: 0; list-style: none; counter-reset: etape; }
     .page-recettes .etapes li { position: relative; padding-left: 2.4rem; margin-bottom: .9rem; counter-increment: etape; }
     .page-recettes .etapes li::before {
-      content: counter(etape); position: absolute; left: 0; top: .05rem;
-      width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--orange-soft); color: var(--orange-dark);
-      font-weight: 600; font-size: .9rem; display: flex; align-items: center; justify-content: center;
+      content: counter(etape) "."; position: absolute; left: 0; top: 0; font-weight: 700; color: var(--orange-dark);
     }
     .page-recettes .astuce {
-      margin-top: 1.4rem; background: var(--green-soft); border: 1px solid #cfe0b4; border-radius: 10px;
-      padding: .9rem 1.1rem; font-size: .95rem;
+      margin-top: 1.4rem; font-size: .95rem;
     }
     .page-recettes .astuce p { margin: 0; }
     .page-recettes .astuce strong { color: var(--green); }
@@ -86,7 +82,7 @@
   <div class="wrap">
     <a href="index.html" class="brand">
       <img src="favicon.svg" alt="" width="34" height="34">
-      <div><strong>Sébastien Boyer</strong><span>Maraîcher · Saint-Bernard</span></div>
+      <div><strong>Sébastien Boyer</strong><span>Maraîcher à Saint-Bernard</span></div>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="main-nav" id="menu" aria-label="Menu principal">
@@ -96,7 +92,7 @@
       <a href="recettes.html">Recettes</a>
       <a href="ferme.html">La ferme</a>
       <a href="contact.html">Nous trouver</a>
-      <a href="tel:+33650515836" class="nav-call">📞 Appeler</a>
+      <a href="tel:+33650515836" class="nav-call">Appeler</a>
     </nav>
   </div>
 </header>
@@ -105,16 +101,14 @@
 
   <section class="page-hero" style="background-image:url('images/butternut-potimarron.jpg')">
     <div class="wrap">
-      <p class="eyebrow">En cuisine</p>
       <h1>Recettes de saison</h1>
-      <p class="lead">Des idées simples pour cuisiner les légumes de la ferme : cardons, courges, pommes de terre, oignons et carottes rouges. Des classiques de chez nous, faciles à refaire à la maison.</p>
+      <p class="lead">Huit recettes avec les légumes de la ferme : cardons, courges, pommes de terre, oignons et carottes rouges.</p>
     </div>
   </section>
 
   <section class="section section-recettes">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">8 recettes</p>
         <h2>Choisissez votre légume</h2>
         <p>Toutes les recettes sont prévues pour 4 personnes. Filtrez par produit, puis cliquez sur une carte pour aller directement à la recette.</p>
       </div>
@@ -136,73 +130,57 @@
             <a class="card" href="#gratin-cardons" data-cat="cardons">
               <img src="images/cardons.jpg" alt="Cardons frais effilés, bien blancs, dans une caisse en bois" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Cardons</span><span class="badge badge-orange">Spécialité lyonnaise</span></div>
                 <h3>Gratin de cardons à la béchamel</h3>
                 <p class="card-meta"><span>1 h 30</span><span>Moyen</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
             <a class="card" href="#cardons-moelle" data-cat="cardons">
               <img src="images/cardons-bocaux.jpg" alt="Bocaux de cardons lyonnais au naturel alignés sur une étagère" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Cardons</span><span class="badge badge-orange">Avec le bocal</span></div>
-                <h3>Cardons à la moelle (version simple)</h3>
+                <h3>Cardons à la moelle</h3>
                 <p class="card-meta"><span>50 min</span><span>Moyen</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
             <a class="card" href="#veloute-potimarron" data-cat="courges oignons">
               <img src="images/courges-variees.jpg" alt="Caisses de courges variées, potimarrons et mini-citrouilles" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Courges</span><span class="badge badge-orange">Sans épluchage</span></div>
                 <h3>Velouté de potimarron</h3>
                 <p class="card-meta"><span>45 min</span><span>Facile</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
             <a class="card" href="#butternut-roti" data-cat="courges">
               <img src="images/miel.jpg" alt="Pots de miel d'acacia, de châtaignier, de fleurs et de sapin" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Courges</span><span class="badge badge-orange">Au four</span></div>
                 <h3>Butternut rôti au four, miel et herbes</h3>
                 <p class="card-meta"><span>55 min</span><span>Facile</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
             <a class="card" href="#gratin-dauphinois" data-cat="pommes-de-terre">
               <img src="images/pommes-de-terre.jpg" alt="Sacs de pommes de terre en filet orange posés sur une palette" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Pommes de terre</span><span class="badge badge-orange">Classique</span></div>
                 <h3>Gratin dauphinois</h3>
                 <p class="card-meta"><span>1 h 45</span><span>Facile</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
             <a class="card" href="#soupe-oignon" data-cat="oignons">
               <img src="images/oignons.jpg" alt="Filets d'oignons jaunes et rouges avec une pancarte de prix" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Oignons</span><span class="badge badge-orange">Plat d'hiver</span></div>
                 <h3>Soupe à l'oignon gratinée</h3>
                 <p class="card-meta"><span>1 h 20</span><span>Facile</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
             <a class="card" href="#salade-betteraves" data-cat="betteraves oignons">
               <img src="images/betteraves.jpg" alt="Caisse en bois remplie de betteraves rouges, appelées carottes rouges" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Betteraves</span><span class="badge badge-orange">Entrée froide</span></div>
                 <h3>Salade de carottes rouges</h3>
                 <p class="card-meta"><span>15 min (+ cuisson)</span><span>Très facile</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
             <a class="card" href="#puree-courge" data-cat="courges pommes-de-terre">
               <img src="images/courges-etal.jpg" alt="Grand étal de courges bleues et musquées en bord de route" loading="lazy">
               <div class="card-body">
-                <div class="badges"><span class="badge">Courges</span><span class="badge badge-orange">Purée ou soupe</span></div>
                 <h3>Purée de courge bleue ou musquée</h3>
                 <p class="card-meta"><span>45 min</span><span>Facile</span></p>
-                <span class="card-link">Voir la recette →</span>
               </div>
             </a>
           </div>
@@ -214,7 +192,6 @@
           <!-- 1 -->
           <article class="recette" id="gratin-cardons" data-cat="cardons">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Cardons</span><span class="badge badge-orange">Incontournable lyonnais</span></div>
               <h2>Gratin de cardons à la béchamel</h2>
               <p>Le grand classique des tables lyonnaises en hiver : des cardons fondants sous une béchamel dorée.</p>
               <ul class="recette-infos">
@@ -232,7 +209,7 @@
                   <li>1 citron</li>
                   <li>1 cuillère à soupe de farine (pour l'eau de cuisson)</li>
                   <li>Gros sel</li>
-                  <li><em>Béchamel :</em> 50 g de beurre, 50 g de farine, 60 cl de lait</li>
+                  <li>Béchamel : 50 g de beurre, 50 g de farine, 60 cl de lait</li>
                   <li>Noix de muscade, sel, poivre</li>
                   <li>80 g de fromage râpé (comté ou gruyère)</li>
                   <li>Un peu de beurre pour le plat</li>
@@ -251,7 +228,7 @@
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> pas le temps d'effiler ? Remplacez les cardons frais par des cardons au naturel en bocal : égouttez-les, rincez-les et passez directement à l'étape 4 (comptez environ 2 bocaux pour 4). Voir aussi notre encadré <a href="#preparer-cardons">« Préparer les cardons frais »</a>.</p>
+              <p><strong>Conseil :</strong> pas le temps d'effiler ? Remplacez les cardons frais par des cardons au naturel en bocal : égouttez-les, rincez-les et passez directement à l'étape 4 (comptez environ 2 bocaux pour 4). Voir aussi notre encadré <a href="#preparer-cardons">« Préparer les cardons frais »</a>.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -262,9 +239,8 @@
           <!-- 2 -->
           <article class="recette" id="cardons-moelle" data-cat="cardons">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Cardons</span><span class="badge badge-orange">Version simplifiée</span></div>
               <h2>Cardons à la moelle</h2>
-              <p>Une version simple de la recette lyonnaise des jours de fête, qui se prépare très bien avec un bocal de cardons au naturel.</p>
+              <p>La recette lyonnaise des jours de fête, en version rapide. Elle se prépare très bien avec un bocal de cardons au naturel.</p>
               <ul class="recette-infos">
                 <li><strong>Pour</strong> 4 personnes</li>
                 <li><strong>Préparation :</strong> 20 min</li>
@@ -299,7 +275,7 @@
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> les cardons au naturel sont déjà effilés et cuits : il suffit de les égoutter et de les rincer pour enlever le goût de la saumure. C'est la solution idéale pour un repas de fête sans y passer la matinée.</p>
+              <p><strong>Conseil :</strong> les cardons au naturel sont déjà effilés et cuits : il suffit de les égoutter et de les rincer pour enlever le goût de la saumure. C'est la solution idéale pour un repas de fête sans y passer la matinée.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -310,7 +286,6 @@
           <!-- 3 -->
           <article class="recette" id="veloute-potimarron" data-cat="courges oignons">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Courges</span><span class="badge badge-orange">Sans épluchage</span></div>
               <h2>Velouté de potimarron</h2>
               <p>Doux, onctueux, avec un petit goût de châtaigne. Et bonne nouvelle : la peau du potimarron se mange, inutile de l'éplucher.</p>
               <ul class="recette-infos">
@@ -345,7 +320,7 @@
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> choisissez un potimarron lourd pour sa taille, à la peau bien orange et sans tache. Entier, il se garde plusieurs semaines dans un endroit frais et sec.</p>
+              <p><strong>Conseil :</strong> choisissez un potimarron lourd pour sa taille, à la peau bien orange et sans tache. Entier, il se garde plusieurs semaines dans un endroit frais et sec.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -356,7 +331,6 @@
           <!-- 4 -->
           <article class="recette" id="butternut-roti" data-cat="courges">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Courges</span><span class="badge badge-orange">Au four</span></div>
               <h2>Butternut rôti au four, miel et herbes</h2>
               <p>Des quartiers de butternut caramélisés, parfumés au thym et au romarin : parfait en accompagnement d'une volaille ou d'un rôti.</p>
               <ul class="recette-infos">
@@ -390,7 +364,7 @@
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> un miel doux comme l'acacia ou le toutes fleurs se marie très bien avec la courge. Vous trouverez des pots de miel à la ferme, à côté des légumes. Une poignée de noix concassées en fin de cuisson, et c'est encore meilleur.</p>
+              <p><strong>Conseil :</strong> un miel doux comme l'acacia ou le toutes fleurs se marie très bien avec la courge. Vous trouverez des pots de miel à la ferme, à côté des légumes. Une poignée de noix concassées en fin de cuisson, et c'est encore meilleur.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -401,7 +375,6 @@
           <!-- 5 -->
           <article class="recette" id="gratin-dauphinois" data-cat="pommes-de-terre">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Pommes de terre</span><span class="badge badge-orange">Classique</span></div>
               <h2>Gratin dauphinois</h2>
               <p>La recette traditionnelle, sans fromage : des pommes de terre fondantes, du lait, de la crème et une pointe d'ail.</p>
               <ul class="recette-infos">
@@ -436,7 +409,7 @@
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> la variété Sasha, polyvalente, convient bien au gratin. Gardez vos pommes de terre au frais, au sec et à l'abri de la lumière pour qu'elles ne verdissent pas.</p>
+              <p><strong>Conseil :</strong> la variété Sasha, polyvalente, convient bien au gratin. Gardez vos pommes de terre au frais, au sec et à l'abri de la lumière pour qu'elles ne verdissent pas.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -447,7 +420,6 @@
           <!-- 6 -->
           <article class="recette" id="soupe-oignon" data-cat="oignons">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Oignons</span><span class="badge badge-orange">Plat d'hiver</span></div>
               <h2>Soupe à l'oignon gratinée</h2>
               <p>Des oignons fondus longuement jusqu'à devenir bien blonds, un bouillon parfumé et une croûte de fromage gratiné.</p>
               <ul class="recette-infos">
@@ -485,7 +457,7 @@
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> ne brusquez pas les oignons. C'est la cuisson lente qui leur donne leur goût sucré ; s'ils commencent à accrocher, ajoutez une cuillère d'eau et baissez le feu.</p>
+              <p><strong>Conseil :</strong> ne brusquez pas les oignons. C'est la cuisson lente qui leur donne leur goût sucré ; s'ils commencent à accrocher, ajoutez une cuillère d'eau et baissez le feu.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -496,7 +468,6 @@
           <!-- 7 -->
           <article class="recette" id="salade-betteraves" data-cat="betteraves oignons">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Betteraves</span><span class="badge badge-orange">Entrée froide</span></div>
               <h2>Salade de carottes rouges</h2>
               <p>Chez nous, la betterave rouge s'appelle souvent « carotte rouge ». En salade, avec une bonne vinaigrette et de l'oignon rouge, c'est l'entrée de saison par excellence.</p>
               <ul class="recette-infos">
@@ -531,7 +502,7 @@
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> la betterave tache ! Portez des gants pour l'éplucher et utilisez une planche facile à laver. Cuites, elles se gardent quelques jours au réfrigérateur, bien emballées.</p>
+              <p><strong>Conseil :</strong> la betterave tache ! Portez des gants pour l'éplucher et utilisez une planche facile à laver. Cuites, elles se gardent quelques jours au réfrigérateur, bien emballées.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -542,9 +513,8 @@
           <!-- 8 -->
           <article class="recette" id="puree-courge" data-cat="courges pommes-de-terre">
             <header class="recette-head">
-              <div class="badges"><span class="badge">Courges</span><span class="badge badge-orange">Purée ou soupe</span></div>
               <h2>Purée de courge bleue ou musquée</h2>
-              <p>Les grosses courges (bleue de Hongrie, musquée de Provence) ont une chair dense et sucrée, idéale en purée… ou en soupe, avec une simple variante.</p>
+              <p>Les grosses courges (bleue de Hongrie, musquée de Provence) ont une chair dense et sucrée, idéale en purée ou en soupe.</p>
               <ul class="recette-infos">
                 <li><strong>Pour</strong> 4 personnes</li>
                 <li><strong>Préparation :</strong> 20 min</li>
@@ -561,7 +531,7 @@
                   <li>30 g de beurre</li>
                   <li>10 cl de lait ou de crème</li>
                   <li>Sel, poivre, une pincée de muscade</li>
-                  <li><em>Pour la version soupe :</em> 1 oignon et environ 1 litre de bouillon</li>
+                  <li>Pour la version soupe : 1 oignon et environ 1 litre de bouillon</li>
                 </ul>
               </div>
               <div>
@@ -572,12 +542,12 @@
                   <li>Faites cuire courge et pommes de terre 20 à 25 min à la vapeur ou dans de l'eau salée, jusqu'à ce qu'elles soient bien tendres.</li>
                   <li>Égouttez soigneusement : la courge rend beaucoup d'eau. Laissez-la sécher 2 min dans la casserole chaude, sur feu doux.</li>
                   <li>Écrasez au presse-purée, ajoutez le beurre et le lait chaud, salez, poivrez et râpez un peu de muscade.</li>
-                  <li><em>Version soupe :</em> faites revenir un oignon émincé, ajoutez les cubes de courge et de pomme de terre, couvrez de bouillon, cuisez 25 min puis mixez avec un trait de crème.</li>
+                  <li>Version soupe : faites revenir un oignon émincé, ajoutez les cubes de courge et de pomme de terre, couvrez de bouillon, cuisez 25 min puis mixez avec un trait de crème.</li>
                 </ol>
               </div>
             </div>
             <div class="astuce">
-              <p><strong>L'astuce du maraîcher :</strong> une grosse courge, c'est beaucoup pour une seule fois. Les morceaux entamés se gardent quelques jours au réfrigérateur, filmés ; la purée se congèle aussi très bien. Pour savoir quelles courges sont disponibles, appelez au <a href="tel:+33650515836">06 50 51 58 36</a>.</p>
+              <p><strong>Conseil :</strong> une grosse courge, c'est beaucoup pour une seule fois. Les morceaux entamés se gardent quelques jours au réfrigérateur, filmés ; la purée se congèle aussi très bien. Pour savoir quelles courges sont disponibles, appelez au <a href="tel:+33650515836">06 50 51 58 36</a>.</p>
             </div>
             <div class="actions">
               <a class="btn btn-outline" href="produits.html">Voir le produit</a>
@@ -593,10 +563,9 @@
   <section class="section section-alt" id="preparer-cardons">
     <div class="wrap">
       <div class="callout callout-green">
-        <div class="icon" aria-hidden="true">🔪</div>
         <div>
           <h3>Préparer les cardons frais</h3>
-          <p>Le cardon demande un peu de patience, mais la technique est simple :</p>
+          <p>Le cardon demande un peu de patience. Il y a trois étapes :</p>
           <ol>
             <li><strong>Effiler :</strong> retirez les feuilles et les côtes trop vertes ou creuses. Avec un économe ou un petit couteau, ôtez les fils qui courent le long des côtes, comme pour le céleri ou la rhubarbe. Des gants évitent d'avoir les doigts tachés.</li>
             <li><strong>Citronner :</strong> coupez en tronçons de 6 à 8 cm et plongez-les aussitôt dans de l'eau citronnée. Le cardon noircit très vite à l'air ; le citron le garde bien blanc.</li>
@@ -648,7 +617,7 @@
         <ul>
           <li>Du lundi au samedi inclus, 8h30 – 18h30</li>
           <li>Commande ou renseignement : appelez pendant les horaires d'ouverture</li>
-          <li><a href="https://www.google.com/maps/search/?api=1&query=49+Chemin+des+Cures+01600+Saint-Bernard" target="_blank" rel="noopener">Itinéraire Google Maps →</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=49+Chemin+des+Cures+01600+Saint-Bernard" target="_blank" rel="noopener">Itinéraire Google Maps</a></li>
         </ul>
       </div>
     </div>
@@ -659,7 +628,7 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=4"></script>
+<script src="js/main.js?v=5"></script>
 <script>
   // Imprimer une seule recette : classe temporaire sur le body + la recette choisie
   (function () {

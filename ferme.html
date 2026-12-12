@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>La ferme · Maraîcher local – Sébastien Boyer, Saint-Bernard (01)</title>
+  <title>La ferme - Maraîcher local – Sébastien Boyer, Saint-Bernard (01)</title>
   <meta name="description" content="Maraîcher de famille depuis plus de 50 ans à Saint-Bernard (Ain), entre Trévoux et Villefranche-sur-Saône : vente à la ferme, circuit court, produits de saison.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=4">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <style>
-    .page-ferme .split-img { border-radius: var(--radius); box-shadow: var(--shadow); width: 100%; object-fit: cover; }
+    .page-ferme .split-img { border-radius: var(--radius); width: 100%; object-fit: cover; }
     .page-ferme .split-img.landscape { aspect-ratio: 4 / 3; }
     .page-ferme .cardon-pics { display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
-    .page-ferme .cardon-pics img { border-radius: var(--radius); aspect-ratio: 3 / 4; object-fit: cover; width: 100%; box-shadow: var(--shadow); }
+    .page-ferme .cardon-pics img { border-radius: var(--radius); aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
     .page-ferme .rating { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
-    .page-ferme .rating .score { font-family: "Fraunces", Georgia, serif; font-size: 3rem; font-weight: 800; color: var(--soil); line-height: 1; }
+    .page-ferme .rating .score { font-family: inherit; font-size: 3rem; font-weight: 800; color: var(--soil); line-height: 1; }
     .page-ferme .rating .stars { color: #f59e0b; font-size: 1.4rem; letter-spacing: .1em; }
   </style>
 </head>
@@ -26,7 +26,7 @@
   <div class="wrap">
     <a href="index.html" class="brand">
       <img src="favicon.svg" alt="" width="34" height="34">
-      <div><strong>Sébastien Boyer</strong><span>Maraîcher · Saint-Bernard</span></div>
+      <div><strong>Sébastien Boyer</strong><span>Maraîcher à Saint-Bernard</span></div>
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="main-nav" id="menu" aria-label="Menu principal">
@@ -36,7 +36,7 @@
       <a href="recettes.html">Recettes</a>
       <a href="ferme.html">La ferme</a>
       <a href="contact.html">Nous trouver</a>
-      <a href="tel:+33650515836" class="nav-call">📞 Appeler</a>
+      <a href="tel:+33650515836" class="nav-call">Appeler</a>
     </nav>
   </div>
 </header>
@@ -45,7 +45,6 @@
 
   <section class="page-hero" style="background-image:url('images/courges-etal.jpg')">
     <div class="wrap">
-      <p class="eyebrow">La ferme · Saint-Bernard (Ain)</p>
       <h1>Du champ au panier</h1>
       <p class="lead">Une affaire familiale de plus de 50 ans, entre Trévoux et Villefranche-sur-Saône.</p>
     </div>
@@ -55,18 +54,10 @@
   <section class="section">
     <div class="wrap split">
       <div>
-        <p class="eyebrow">Qui sommes-nous ?</p>
         <h2>Maraîchers de famille depuis plus de 50 ans</h2>
         <p>Notre exploitation maraîchère est une affaire familiale de plus de 50 ans, située à Saint-Bernard, entre Trévoux et Villefranche-sur-Saône.</p>
         <p>Nous proposons une vente à la ferme, en circuit court, avec des produits locaux et de saison.</p>
-        <div class="badges">
-          <span class="badge">Maraîcher</span>
-          <span class="badge">Producteur local</span>
-          <span class="badge">Vente à la ferme</span>
-          <span class="badge">Circuit court</span>
-          <span class="badge">Fruits et légumes de saison</span>
-          <span class="badge">Val de Saône</span>
-        </div>
+        <p class="muted">Maraîcher, producteur local, vente à la ferme, circuit court, fruits et légumes de saison, Val de Saône.</p>
         <div class="actions">
           <a href="produits.html" class="btn btn-primary">Voir les produits et les prix</a>
           <a href="contact.html" class="btn btn-outline">Venir à la ferme</a>
@@ -84,7 +75,6 @@
         <img src="images/cardons-bocaux.jpg" alt="Bocaux de cardons lyonnais au naturel alignés sur une étagère" loading="lazy">
       </div>
       <div>
-        <p class="eyebrow">La spécialité</p>
         <h2>Le cardon, légume de chez nous</h2>
         <p class="lead">Le cardon est un légume emblématique de la région lyonnaise, incontournable des tables de fin d'année.</p>
         <p>Ses côtes sont effilées à la main, un travail patient qui les débarrasse de leurs fils. En saison, à l'automne et en hiver, on les trouve <strong>frais</strong> sur l'étal.</p>
@@ -101,7 +91,6 @@
   <section class="section">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">En images</p>
         <h2>Un tour sur l'étal</h2>
         <p>Quelques photos prises à la ferme, au fil des saisons.</p>
       </div>
@@ -174,7 +163,7 @@
           <p>Ouvert du lundi au samedi inclus, de 8h30 à 18h30.</p>
         </div>
         <div class="actions">
-          <a href="tel:+33650515836" class="btn btn-primary">📞 06 50 51 58 36</a>
+          <a href="tel:+33650515836" class="btn btn-primary">06 50 51 58 36</a>
           <a href="contact.html" class="btn btn-ghost">Nous trouver</a>
         </div>
       </div>
@@ -206,7 +195,7 @@
         <ul>
           <li>Du lundi au samedi inclus, 8h30 – 18h30</li>
           <li>Commande ou renseignement : appelez pendant les horaires d'ouverture</li>
-          <li><a href="https://www.google.com/maps/search/?api=1&query=49+Chemin+des+Cures+01600+Saint-Bernard" target="_blank" rel="noopener">Itinéraire Google Maps →</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=49+Chemin+des+Cures+01600+Saint-Bernard" target="_blank" rel="noopener">Itinéraire Google Maps</a></li>
         </ul>
       </div>
     </div>
@@ -217,6 +206,6 @@
   </div>
 </footer>
 
-<script src="js/main.js?v=4"></script>
+<script src="js/main.js?v=5"></script>
 </body>
 </html>
