@@ -52,6 +52,12 @@ var ANNONCE = null;
   box.querySelector('.popup-ok').focus();
 })();
 
+// Barre du produit de saison : masquée une fois la date data-fin passée
+(function () {
+  var bar = document.querySelector('.notice[data-fin]');
+  if (bar && new Date() > new Date(bar.dataset.fin + 'T23:59:59')) bar.hidden = true;
+})();
+
 // Menu mobile + lien actif + année du pied de page
 (function () {
   var toggle = document.querySelector('.nav-toggle');
