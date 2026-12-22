@@ -157,7 +157,7 @@ a.card { text-decoration: none; color: inherit; }
 .info-box p:last-child { margin-bottom: 0; }
 
 /* ---------- Tableaux ---------- */
-.table-wrap { overflow-x: auto; border: 1px solid var(--line); background: var(--paper); }
+.table-wrap { position: relative; overflow-x: auto; border: 1px solid var(--line); background: var(--paper); }
 table { width: 100%; border-collapse: collapse; font-size: .95rem; }
 th, td { padding: .7rem .9rem; text-align: left; border-bottom: 1px solid var(--line); }
 thead th { background: var(--sand); font-weight: 600; white-space: nowrap; }

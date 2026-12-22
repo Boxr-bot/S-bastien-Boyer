@@ -72,9 +72,11 @@ var ANNONCE = null;
     });
   }
 
-  var page = location.pathname.split('/').pop() || 'index.html';
+  // Cloudflare affiche les adresses sans « .html » : on compare donc sans l'extension
+  var nom = function (p) { return p.split('/').pop().replace(/\.html$/, '') || 'index'; };
+  var page = nom(location.pathname);
   document.querySelectorAll('.main-nav a[href]').forEach(function (a) {
-    if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
+    if (nom(a.getAttribute('href')) === page) a.setAttribute('aria-current', 'page');
   });
 
   var y = document.getElementById('year');
