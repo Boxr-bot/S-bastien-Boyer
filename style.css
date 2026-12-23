@@ -57,7 +57,7 @@ small { font-size: .82rem; color: var(--muted); }
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 1rem; }
 .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--soil); }
-.brand img { width: 46px; height: 46px; }
+.brand img { width: 60px; height: 60px; }
 .brand strong { font-size: 1.15rem; display: block; line-height: 1.1; }
 .brand span { font-size: .78rem; color: var(--muted); display: block; }
 .main-nav { display: flex; align-items: center; gap: .3rem; }
