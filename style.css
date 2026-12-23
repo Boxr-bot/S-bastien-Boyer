@@ -57,7 +57,7 @@ small { font-size: .82rem; color: var(--muted); }
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 1rem; }
 .brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--soil); }
-.brand img { width: 34px; height: 34px; }
+.brand img { width: 46px; height: 46px; }
 .brand strong { font-size: 1.15rem; display: block; line-height: 1.1; }
 .brand span { font-size: .78rem; color: var(--muted); display: block; }
 .main-nav { display: flex; align-items: center; gap: .3rem; }
@@ -205,6 +205,7 @@ tbody tr:last-child td { border-bottom: 0; }
 .site-footer { background: var(--soil); color: #e7dfd3; padding: 3.5rem 0 1.5rem; font-size: .93rem; margin-top: 0; }
 .site-footer a { color: #fdba74; text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
+.footer-logo { display: block; width: 120px; height: 120px; margin: 0 0 1rem -.5rem; }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
 .site-footer h4 { color: #fff; font-size: 1.05rem; margin-bottom: .7rem; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
