@@ -56,7 +56,7 @@ small { font-size: .82rem; color: var(--muted); }
   border-bottom: 1px solid var(--line);
 }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 1rem; }
-.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--soil); }
+.brand { flex: none; display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--soil); }
 .brand img { width: 60px; height: 60px; }
 .brand strong { font-size: 1.15rem; display: block; line-height: 1.1; }
 .brand span { font-size: .78rem; color: var(--muted); display: block; }
@@ -242,6 +242,15 @@ tbody tr:last-child td { border-bottom: 0; }
 @keyframes popup-rise { from { opacity: 0; transform: translateY(16px); } }
 
 /* ---------- Responsive ---------- */
+/* Écrans moyens : menu plus serré pour laisser la place au logo */
+@media (min-width: 1021px) and (max-width: 1260px) {
+  .main-nav { gap: 0; }
+  .main-nav a { padding: .45rem .5rem; font-size: .92rem; }
+}
+@media (max-width: 380px) {
+  .brand img { width: 50px; height: 50px; }
+  .site-header .wrap { gap: .5rem; }
+}
 @media (max-width: 900px) {
   .grid-3 { grid-template-columns: 1fr 1fr; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
