@@ -4,6 +4,7 @@
    page : bloc <style> dans la page, préfixé par sa classe body.
    ========================================================= */
 :root {
+  color-scheme: only light; /* empêche les téléphones en mode sombre d'inverser les couleurs */
   --cream: #ffffff;
   --sand: #eff2ec;
   --paper: #ffffff;
